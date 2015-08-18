@@ -16,7 +16,7 @@ Installing tomoauto itself is easy, but it has a large number of dependencies na
 
         $ itomoauto
         Lua 5.3.0  Copyright (C) 1994-2015 Lua.org, PUC-Rio
-        \> os.exit()
+        > os.exit()
 
 4. Configure the global defaults for tomoauto by editing the file `lib/lua/5.3/tomoauto/config.lua`. Some important fields will vary from the defaults set here namely, microscope voltage and spherical aberration, what programs are used for CTF estimation and reconstruction, and location of CTF background micrographs if using IMOD to handle CTF estimation with `ctfplotter`. See the Configuration page in the wiki for more on global and local configuration for tomoauto.
 
