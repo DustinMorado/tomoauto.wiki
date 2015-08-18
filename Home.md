@@ -12,10 +12,10 @@ tomoauto currently supports these software packages:
 * [tomo3d](https://sites.google.com/site/3demimageprocessing/tomo3d)
 * [CTFFIND4](http://http://grigoriefflab.janelia.org/ctffind4)
 * [MOTIONCORR](http://cryoem.ucsf.edu/software/software.html)
-* RAPTOR ( _as included in IMOD_ )
-* Some [Protomo/i3](http://http://www.electrontomography.org)
-* Some [Dynamo](https://dynamo.bioz.unibas.ch)
-* Some [Pytom](http://pytom.org/)
+* [RAPTOR](http://fernandoamat.com/index.php?option=com_content&view=article&id=49:raptor&catid=38:bioimaging&Itemid=56) ( _as included in IMOD_ )
+* [Protomo/i3](http://http://www.electrontomography.org) ( _Writing transform directive files_ )
+* [Dynamo](https://dynamo.bioz.unibas.ch) ( _Writing initial subvolume tables_ )
+* [Pytom](http://pytom.org/) ( _Writing template matching job scripts_ )
 
 # License
 tomoauto is an open-source project provided under the MIT license:
