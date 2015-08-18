@@ -1,7 +1,7 @@
 # tomoauto wiki
 Welcome! 
 
-This wiki contains helpful information on how to install, setup, use and (hopefully and eventually) grok the tomoauto software package. There are pages on Installation, Tutorials, API Documentation, and FAQ.
+This wiki contains helpful information on how to install, setup, use and (hopefully and eventually) grok the tomoauto software package. There are pages on Installation, Configuration, Tutorials, API Documentation, and FAQ.
 
 # What is tomoauto?
 tomoauto is a wrapper-library and collection of scripts written in [Lua](http://lua.org) that coordinates a multitude of other software packages, targeted towards processing cryo-electron microscopy (Cryo-EM) and cryo-electron tomography (Cryo-ET) data, into a unified pipeline so that users can more easily create batch processing tasks and configure many packages in a simple manner.
