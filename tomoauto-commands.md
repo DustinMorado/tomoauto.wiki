@@ -7,8 +7,8 @@ tomoauto executables are written in Lua and care has been taken to make sure cod
 ### align_dose_fractioned
 Use IMOD `xfalign` to align dose-fractionated subframes
 
-**Usage: `align_dose_fractioned [--local-configuration | -L CONFIG] INPUT.mrc OUTPUT.mrc`**
+**Usage: `align_dose_fractioned [options] INPUT.mrc OUTPUT.mrc`**
 
 *Options*
-* --local-configuration, -L
+* --local-configuration, -L CONFIG
     * Use `CONFIG` as a local configuration file to override default program values.  
