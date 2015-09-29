@@ -5,19 +5,29 @@ Lua excels in this regard because the main data structure in Lua is the table ob
 
 ##### $TOMOAUTOROOT/lib/lua/5.3/tomoauto/settings/xfproduct.lua    
 ```lua
-local config = require('tomoauto.config') -- We need to access the functions in the tomoauto config module
+-- We need to access the functions in the tomoauto config module
+local config = require('tomoauto.config') 
 
-local xfproduct = { -- Lua table object
-  Name = 'TOMOAUTO{basename}_xfproduct.com' -- TOMOAUTO{basename} will be replaced with tilt series basename
+-- This is the form of a Lua table object
+local xfproduct = {
+  -- TOMOAUTO{basename} will be replaced with tilt series basename
+  -- e.g. For tiltseries_0001.st --> tiltseries_0001_xfproduct.com
+  Name = 'TOMOAUTO{basename}_xfproduct.com'
   Log  = 'TOMOAUTO{basename}_xfproduct.log'
       
-  'CommandLine', -- Table entries without a defined key are indexed numerically from 1
-  CommandLine = { -- Another Lua table object defining this option. Command line is how we run the script.
-    use = true, -- We will use this option (always true for CommandLine!)
-    value = '$xfproduct -StandardInput' -- The value to be used for the option, here tells IMOD to read the file
+  -- Table entries without an explicit key are indexed numerically from 1
+  'CommandLine',
+
+  -- Tables can be nested and so we use another table for options.
+  CommandLine = {
+    -- We set use to true to state that we want to use the option
+    use = true,
+    -- We set value as the argument to the option.
+    value = '$xfproduct -StandardInput'
   }
 
-  'InputFile1', -- We use long form option values for all IMOD commands
+  -- All options are the IMOD long form for best readability
+  'InputFile1',
   InputFile1 = {
     use = true,
     value = TOMOAUTO{basename}.prexg
@@ -37,8 +47,9 @@ local xfproduct = { -- Lua table object
  
   'ScaleShifts',
   ScaleShifts = {
-    use = false, -- We don't use this option by default so it's set to false
-    value = nil  -- We don't have a good default value for this option so we just leave it set to nil (empty)
+    -- We don't use this option by default so use is set to false
+    use = false,
+    value = nil
   },
  
   'OneXformToMultiply',
@@ -46,9 +57,11 @@ local xfproduct = { -- Lua table object
     use = false,
     value = nil
   },
-} -- End of our configuration table for xfproduct
+}
+-- End of our configuration table for xfproduct
 
--- We let our configuration access functions from the IMOD class within the tomoauto config module.
+-- We let our configuration access functions from the
+-- IMOD class within the tomoauto config module.
 setmetatable(xfproduct, { __index = config.IMOD })
 ```
 
@@ -59,8 +72,11 @@ If we wanted use the `OneXformToMultiply` option in `xfproduct`, but didn't want
 
 ##### ./local_configuration.lua
 ```lua
-xfproduct = { OneXformToMultiply = { use = true, value = 2 } } -- Whitespace is not important in Lua
-newstack  = { BinByFactor    = { use = true, value = 2 }, -- We can specify options for multiple commands
+-- Whitespace is not important in Lua
+xfproduct = { OneXformToMultiply = { use = true, value = 2 } }
+
+-- We can specify options for multiple commands
+newstack  = { BinByFactor    = { use = true, value = 2 },
               FloatDensities = { use = true, value = 2 } }
 ```
 and then we can have these options take effect in tomoauto using the local configuration option.
