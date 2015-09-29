@@ -81,5 +81,6 @@ newstack  = { BinByFactor    = { use = true, value = 2 },
 ```
 and then we can have these options take effect in tomoauto using the local configuration option.
 ```
-tomoauto --local-configuration ./local_configuration.lua <tiltseries filename> <fiducial diameter in nm>
+tomoauto --local-configuration ./local_configuration.lua \
+    <tiltseries filename> <fiducial diameter in nm>
 ```
