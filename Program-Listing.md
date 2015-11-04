@@ -3,7 +3,6 @@ tomoauto executables are written in Lua and care has been taken to make sure cod
 * [align_dose_fractioned](#align_dose_fractioned)
 * [dose_fractioned_to_stack](#dose_fractioned_to_stack)
 * [fix_montage_stack](#fix_montage_stack)
-* [generate_command_files](#generate_command_files)
 * [get_tilt_angles](#get_tilt_angles)
 
 #### align_dose_fractioned
