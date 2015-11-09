@@ -7,7 +7,7 @@ Installing tomoauto itself is easy, but it has a large number of dependencies na
 
     [ _Note: You may have to run the above command with root privileges to install in system-wide directories._ ]
     
-2. Change into the newly created tomoauto directory and execute the `install_tomoauto.sh` script (of course you checked that it doesn't do anything evil right?) This script compiles a copy of Lua 5.3 and LuaFileSystem local to the tomoauto directory as well as installing the libraries and commands included in the tomoauto `src` directory to their appropriate locations, and finally generates a script to be sourced to set the correct shell environment variables to use tomoauto.
+2. Change into the newly created tomoauto directory and execute the `install_tomoauto.sh` script. This script compiles a copy of Lua 5.3 and LuaFileSystem local to the tomoauto directory as well as installing the libraries and commands included in the tomoauto `src` directory to their appropriate locations, and finally generates a script to be sourced to set the correct shell environment variables to use tomoauto.
 
         $ cd tomoauto
         $ ./install_tomoauto.sh
