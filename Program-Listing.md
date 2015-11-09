@@ -26,11 +26,6 @@ Use MOTIONCORR `dosefgpu_driftcorr` corrected subframes and make a new corrected
 * `-L, --local-configuration=CONFIG`
     * Use `CONFIG` as a local configuration file to override default program values.
 
-#### fix_montage_stack
-Sometimes you may find that a tilt-series collected by SerialEM inappropriately contains montage piece coordinates which makes it not display correctly in `3dmod`. This function removes the piece coordinates from the extended header and header so the file displays correctly. Note that in later versions of IMOD you can also use the `-FixExtra` option of `alterheader` to do the same thing.
-
-**Usage: `fix_montage_stack INPUT.st [OUTPUT.st]`**
-
 #### get_tilt_angles
 Get the tilt angles from the extended header or mdoc file for a tilt-series. Angles are written to file if output file is given or by default to stdout. 
 
