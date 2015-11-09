@@ -35,7 +35,7 @@ Sometimes you may find that a tilt-series collected by SerialEM inappropriately 
 #### get_tilt_angles
 Get the tilt angles from the extended header or mdoc file for a tilt-series. Angles are written to file if output file is given or by default to stdout. 
 
-**Usage: `get_tilt_angles [OPTIONS] INPUT.st [OUTPUT.st]`**
+**Usage: `get_tilt_angles [OPTIONS] INPUT.st [OUTPUT.rawtlt]`**
 
 *Options*
 * `-m, --mdoc=MDOC_FILE`
